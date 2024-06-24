@@ -26,9 +26,21 @@ Please install a Node.js LTS from address below:
 
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
+## Install Back-end
+
+Run XAMPP as Administrator.
+
+Go to phpMyAdmin and create database for this.
+
+Go to folder C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\saas-app.
+
+Copy .env.example with name .env
+
+Edit .env and add right settings.
+
 ## Install Front-end
 
-Go to folder C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\login-form
+Go to folder C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\login-form.
 
 Copy .env.sample with name .env.local
 
@@ -37,5 +49,3 @@ Edit .env.local and add right settings for REACT_APP_PUSHER_KEY= and REACT_APP_P
 Then run command below in C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\login-form on Windows PowerShell/CMD/Terminal.
 
 `npm install --legacy-peer-deps`
-
-
