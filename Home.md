@@ -89,3 +89,7 @@ Edit .env.local and add right settings for REACT_APP_PUSHER_KEY= and REACT_APP_P
 Then run command below in C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\login-form on Windows PowerShell/CMD/Terminal.
 
 `npm install --legacy-peer-deps`
+
+To run and/or start front-end you can just run command below on Windows PowerShell/CMD/Terminal.
+
+`npm start`
