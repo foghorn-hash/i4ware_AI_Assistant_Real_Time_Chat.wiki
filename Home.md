@@ -41,10 +41,15 @@ Edit .env and add right settings.
 Then run commands below in C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\saas-app folder on Windows PowerShell/CMD/Terminal.
 
 `composer install`
+
 `php artisan key:generate`
+
 `php artisan migrate`
+
 `php artisan db:seed`
+
 `php artisan passport:install`
+
 `php artisan storage:link`
 
 ## Install Front-end
