@@ -1,4 +1,4 @@
-# Welcome to the i4ware_AI_Assistant_Real_Time_Chat wiki!
+# Welcome to the i4ware AI Assistant Real-Time Chat wiki!
 
 ## Install Development Environment
 
