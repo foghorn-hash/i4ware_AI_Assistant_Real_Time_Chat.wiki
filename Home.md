@@ -38,6 +38,24 @@ Copy .env.example with name .env
 
 Edit .env and add right settings.
 
+APP_DOMAIN_ADMIN=www.i4ware.fi
+APP_DOMAIN_ADMIN_FULLNAME="Jon Doe"
+APP_DOMAIN_ADMIN_EMAIL=don.joe@i4ware.fi
+APP_DOMAIN_ADMIN_PASSWORD=12345678
+APP_DOMAIN_ADMIN_COMPANY="i4ware Software"
+
+Settings above is for admin domain case when you run php artisan db:seed command.
+
+PUSHER_APP_ID=
+PUSHER_APP_KEY=
+PUSHER_APP_SECRET=
+PUSHER_APP_CLUSTER=mt1
+
+OPENAI_API_KEY=
+OPENAI_MAX_TOKENS=1500
+
+Settings above is for OpenAI and Pusher support.
+
 Then run commands below in C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\saas-app folder on Windows PowerShell/CMD/Terminal.
 
 `composer install`
