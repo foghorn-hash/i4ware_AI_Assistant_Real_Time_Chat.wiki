@@ -62,7 +62,7 @@ Settings above is for admin domain case when you run php artisan db:seed command
 
 `OPENAI_MAX_TOKENS=1500`
 
-Settings above is for OpenAI and Pusher support.
+Settings above is for OpenAI ([https://openai.com/api/](https://openai.com/api/)) and Pusher ([https://pusher.com/](https://pusher.com/)) support.
 
 Then run commands below in C:\xampp\htdocs\i4ware_AI_Assistant_Real_Time_Chat\saas-app folder on Windows PowerShell/CMD/Terminal.
 
